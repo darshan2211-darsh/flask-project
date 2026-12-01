@@ -60,7 +60,9 @@ mysql -u root -p < schema.sql
 
 ## clone repo
 
-sudo git clone
+sudo git clone 
+
+
 
 
 
