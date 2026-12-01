@@ -60,7 +60,7 @@ mysql -u root -p < schema.sql
 
 ## clone repo
 
-sudo git clone 
+sudo git clone  https://github.com/darshan2211-darsh/flask-project.git
 
 
 
